@@ -1,0 +1,8 @@
+Test Message (truncated),LR Prediction,RF Prediction
+Congratulations! You have won a free ticket to Bahamas. Clai...,SPAM,SPAM
+"Hey, are we meeting for lunch today?",HAM,HAM
+URGENT! Your account has been suspended. Verify your details...,HAM,HAM
+Can you send me the project files?,HAM,HAM
+You have been selected for a $1000 Walmart gift card. Click ...,HAM,SPAM
+"Hi mom, I'll call you in 10 minutes.",HAM,HAM
+"Exclusive offer just for you, lowest car insurance rates. Ca...",HAM,HAM
